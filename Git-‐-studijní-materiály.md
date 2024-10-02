@@ -39,6 +39,7 @@ simulace push: git push --dry-run
 ověření napojení na REPO
 
 -ověření vzdáleného repozitáře (origin): `git remote -v`
+
 -simulace push: `git push --dry-run`
 
 
