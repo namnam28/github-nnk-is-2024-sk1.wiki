@@ -37,6 +37,7 @@ simulace push: git push --dry-run
 - `git config --global --unset user.email`
 
 ověření napojení na REPO
+
 -ověření vzdáleného repozitáře (origin): `git remote -v`
 -simulace push: `git push --dry-run`
 
